@@ -1,0 +1,16 @@
+# Dependências do projeto Q-learning Flappy Bird (testado com Python 3.12)
+#
+# Instalação:
+#   sudo apt install python3-tk python3-venv   # Ubuntu/Debian (tkinter não vem pelo pip)
+#   python3 -m venv venv
+#   source venv/bin/activate
+#   pip install -r requirements.txt
+#
+# Execução:
+#   python iniciar_algoritmo.py
+
+flappy-bird-gymnasium==0.4.0
+gymnasium==1.4.0
+numpy==2.5.2
+pygame==2.6.1
+matplotlib==3.11.2
